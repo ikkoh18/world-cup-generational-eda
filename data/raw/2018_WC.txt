@@ -1,0 +1,606 @@
+,,,,,,Playing Time,Playing Time,Playing Time,Playing Time,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Performance,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,Per 90 Minutes,,-additional
+Rk,Player,Pos,Squad,Age,Born,MP,Starts,Min,90s,Gls,Ast,G+A,G-PK,PK,PKatt,CrdY,CrdR,Gls,Ast,G+A,G-PK,G+A-PK,Matches,-9999
+1,Mohamed Abdel-Shafy,DF,eg Egypt,32,1985,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f948de7f
+2,Shehu Abdullahi,DF,ng Nigeria,25,1993,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7ecc9dee
+3,Johnny Acosta,DF,cr Costa Rica,34,1983,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,6aaf0284
+4,Marcos Acuña,MF,ar Argentina,26,1991,1,1,90,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,81442ecb
+5,Luis Advíncula,DF,pe Peru,28,1990,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cacadf4f
+6,Sergio Agüero,FW,ar Argentina,30,1988,4,2,179,2.0,2,0,2,2,0,0,0,0,1.01,0.00,1.01,1.01,1.01,Matches,4d034881
+7,Abel Aguilar,MF,co Colombia,33,1985,1,1,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6936b41b
+8,Karim El Ahmadi,MF,ma Morocco,33,1985,3,3,265,2.9,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,0ff9eabc
+9,Manuel Akanji,DF,ch Switzerland,22,1995,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,89ac64a6
+10,Igor Akinfeev,GK,ru Russia,32,1986,5,5,510,5.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,42ec696a
+11,Jordi Alba,DF,es Spain,29,1989,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4601e194
+12,Thiago Alcántara,MF,es Spain,27,1991,2,1,94,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,77e84962
+13,Toby Alderweireld,DF,be Belgium,29,1989,6,6,540,6.0,0,1,1,0,0,0,2,0,0.00,0.17,0.17,0.00,0.17,Matches,f7d50789
+14,Trent Alexander-Arnold,MF,eng England,19,1998,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cd1acf9d
+15,Alisson,GK,br Brazil,25,1992,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7a2e46a8
+16,Dele Alli,MF,eng England,22,1996,5,4,362,4.0,1,0,1,1,0,0,0,0,0.25,0.00,0.25,0.25,0.25,Matches,cea4ee8f
+17,Edson Álvarez,DF,mx Mexico,20,1997,4,3,267,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,8b3ab7ad
+18,Michael Amir Murillo,DF,pa Panama,22,1996,2,2,180,2.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,349cae8f
+19,Vahid Amiri,FWMF,ir IR Iran,30,1988,3,3,265,2.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,750cc65b
+20,Nordin Amrabat,MFFW,ma Morocco,31,1987,3,3,255,2.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7c2a398c
+21,Sofyan Amrabat,DFMF,ma Morocco,21,1996,1,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5a2cb25d
+22,Karim Ansarifard,MF,ir IR Iran,28,1990,3,2,179,2.0,1,0,1,0,1,1,1,0,0.50,0.00,0.50,0.00,0.00,Matches,50cddd19
+23,Pedro Aquino,MF,pe Peru,23,1995,3,1,139,1.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c4bfc6c5
+24,Santiago Arias,DF,co Colombia,26,1992,4,4,385,4.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fdd60087
+25,Franco Armani,GK,ar Argentina,31,1986,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b3e42951
+26,Kári Árnason,DF,is Iceland,35,1982,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7603aa77
+27,Giorgian de Arrascaeta,MF,uy Uruguay,24,1994,2,1,86,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,be8d02dd
+28,Abdiel Arroyo,FW,pa Panama,24,1993,2,0,32,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,661c4991
+29,Daniel Arzani,FWMF,au Australia,19,1999,3,0,63,0.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,cd512214
+30,Marco Asensio,MF,es Spain,22,1996,3,1,132,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,45af8a54
+31,Iago Aspas,FWMF,es Spain,30,1987,3,0,72,0.8,1,0,1,1,0,0,0,0,1.25,0.00,1.25,1.25,1.25,Matches,7dcf86f6
+32,Muhannad Assiri,FWMF,sa Saudi Arabia,31,1986,2,0,33,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e64f7470
+33,Ludwig Augustinsson,DF,se Sweden,24,1994,5,5,450,5.0,1,0,1,1,0,0,0,0,0.20,0.00,0.20,0.20,0.20,Matches,9fec8860
+34,Renato Augusto,MF,br Brazil,30,1988,3,0,53,0.6,1,0,1,1,0,0,0,0,1.70,0.00,1.70,1.70,1.70,Matches,83a6367a
+35,Ricardo Ávila,MF,pa Panama,21,1997,2,1,109,1.2,0,1,1,0,0,0,1,0,0.00,0.83,0.83,0.00,0.83,Matches,7b8c3884
+36,Hugo Ayala,DF,mx Mexico,31,1987,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cf9989c2
+37,Sardar Azmoun,FW,ir IR Iran,23,1995,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,10549b49
+38,Randall Azofeifa,MF,cr Costa Rica,33,1984,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fcb91dac
+39,Carlos Bacca,FW,co Colombia,31,1986,3,0,94,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,09a9e921
+40,Milan Badelj,MF,hr Croatia,29,1989,3,1,106,1.2,1,1,2,1,0,0,0,0,0.85,0.85,1.70,0.85,1.70,Matches,e8c930bb
+41,Anice Badri,MFFW,tn Tunisia,27,1990,3,2,225,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b4006330
+42,Hattan Bahebri,FW,sa Saudi Arabia,25,1992,3,2,155,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b4f50ff5
+43,Keita Baldé,FW,sn Senegal,23,1995,1,1,79,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,509a4ccb
+44,Leon Balogun,DF,ng Nigeria,29,1988,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,78e68b4d
+45,Felipe Baloy,DF,pa Panama,37,1981,1,0,22,0.2,1,0,1,1,0,0,0,0,4.09,0.00,4.09,4.09,4.09,Matches,2229d417
+46,Éver Banega,MF,ar Argentina,29,1988,3,2,217,2.4,0,2,2,0,0,0,2,0,0.00,0.83,0.83,0.00,0.83,Matches,fa937f7a
+47,Yoel Bárcenas,MFFW,pa Panama,24,1993,3,3,220,2.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b39849eb
+48,Wílmar Barrios,MF,co Colombia,24,1993,3,2,270,3.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,8e7f49d3
+49,Michy Batshuayi,FW,be Belgium,24,1993,3,1,114,1.3,1,0,1,1,0,0,0,0,0.79,0.00,0.79,0.79,0.79,Matches,2973d8ff
+50,Jan Bednarek,DF,pl Poland,22,1996,3,2,225,2.5,1,0,1,1,0,0,1,0,0.40,0.00,0.40,0.40,0.40,Matches,4115ce4e
+51,Rami Bedoui,DF,tn Tunisia,28,1990,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bc844eb7
+52,Aziz Behich,DF,au Australia,27,1990,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b6867b96
+53,Valon Behrami,MF,ch Switzerland,33,1985,4,4,308,3.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,d3d758d8
+54,Alireza Beiranvand,GK,ir IR Iran,25,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6ca0b04a
+55,Younès Belhanda,MFFW,ma Morocco,28,1990,3,3,226,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e204ec12
+56,Mohamed Ben Amor,DFMF,tn Tunisia,26,1992,1,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b2a390b3
+57,Farouk Ben Mustapha,GK,tn Tunisia,28,1989,2,1,165,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7b3c3cdf
+58,Fakhreddine Ben Youssef,FW,tn Tunisia,26,1991,3,3,270,3.0,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,ca6f10e6
+59,Syam Ben Youssef,DF,tn Tunisia,29,1989,2,2,130,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2293f5df
+60,Yohan Benalouane,DF,tn Tunisia,31,1987,1,0,50,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8309b068
+61,Medhi Benatia,DF,ma Morocco,31,1987,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,3b15ef2d
+62,Rodrigo Bentancur,MFFW,uy Uruguay,20,1997,5,5,362,4.0,0,1,1,0,0,0,2,0,0.00,0.25,0.25,0.00,0.25,Matches,3b8674e6
+63,Bartosz Bereszyński,MFDF,pl Poland,25,1992,3,2,169,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,61b3978f
+64,Jóhann Berg Guðmundsson,MF,is Iceland,27,1990,2,2,152,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f72293fc
+65,Marcus Berg,FW,se Sweden,31,1986,5,5,425,4.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b39bf63f
+66,Lucas Biglia,MF,ar Argentina,32,1986,1,1,53,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5710a281
+67,Mame Biram Diouf,FW,sn Senegal,30,1987,2,1,66,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7f4f3e49
+68,Birkir Bjarnason,MF,is Iceland,30,1988,3,3,269,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,da13074e
+69,Jérôme Boateng,DF,de Germany,29,1988,2,2,171,1.9,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00,Matches,2db2fd7b
+70,Christian Bolaños,MF,cr Costa Rica,34,1984,2,0,68,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,da2911c4
+71,Celso Borges,MF,cr Costa Rica,30,1988,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b8836910
+72,Miguel Borja,FW,co Colombia,25,1993,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,211dc5fd
+73,Aziz Bouhaddouz,FW,ma Morocco,31,1987,2,0,20,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2c143d6c
+74,M'barek Boussoufa,MF,ma Morocco,33,1984,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,da17c670
+75,Khalid Boutaïb,FW,ma Morocco,31,1987,2,2,139,1.5,1,0,1,1,0,0,0,0,0.65,0.00,0.65,0.65,0.65,Matches,6074b849
+76,Dedryck Boyata,DF,be Belgium,27,1990,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7c473e12
+77,Filip Bradarić,MF,hr Croatia,26,1992,1,0,26,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,605873e1
+78,Martin Braithwaite,FW,dk Denmark,27,1991,4,2,251,2.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fd771f95
+79,Julian Brandt,FWMF,de Germany,22,1996,3,0,22,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a167537f
+80,Mohammed Al-Breik,DF,sa Saudi Arabia,25,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bd448676
+81,Dylan Bronn,DF,tn Tunisia,22,1995,2,2,113,1.3,1,0,1,1,0,0,0,0,0.80,0.00,0.80,0.80,0.80,Matches,edd81e2a
+82,Marcelo Brozović,MF,hr Croatia,25,1992,6,4,459,5.1,0,1,1,0,0,0,1,0,0.00,0.20,0.20,0.00,0.20,Matches,33b8d077
+83,Ali Al-Bulaihi,DF,sa Saudi Arabia,28,1989,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8d7b2936
+84,Sergio Busquets,MF,es Spain,29,1988,4,4,390,4.3,0,1,1,0,0,0,1,0,0.00,0.23,0.23,0.00,0.23,Matches,5ab0ea87
+85,Jakub Błaszczykowski,MF,pl Poland,32,1985,1,1,45,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2b350e6b
+86,Willy Caballero,GK,ar Argentina,36,1981,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a179d516
+87,Martín Cáceres,DF,uy Uruguay,31,1987,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e94d79e3
+88,Gary Cahill,DF,eng England,32,1985,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7914b9fe
+89,Tim Cahill,FWMF,au Australia,38,1979,1,0,38,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e5a2dfc2
+90,Duje Ćaleta-Car,DF,hr Croatia,21,1996,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,94f8d10c
+91,Francisco Calvo,DF,cr Costa Rica,25,1992,2,1,106,1.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,706bd23f
+92,Joel Campbell,FW,cr Costa Rica,25,1992,2,1,115,1.3,0,1,1,0,0,0,1,0,0.00,0.78,0.78,0.00,0.78,Matches,895ff3ca
+93,Mehdi Carcela,FWMF,ma Morocco,28,1989,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dc415e39
+94,Yannick Carrasco,MF,be Belgium,24,1993,4,3,238,2.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,de39485a
+95,André Carrillo,MF,pe Peru,27,1991,3,3,258,2.9,1,0,1,1,0,0,0,0,0.35,0.00,0.35,0.35,0.35,Matches,7527558b
+96,Wilder Cartagena,MF,pe Peru,23,1994,1,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9f0f5d15
+97,Dani Carvajal,DF,es Spain,26,1992,3,2,231,2.6,0,1,1,0,0,0,0,0,0.00,0.39,0.39,0.00,0.39,Matches,4958bfb2
+98,William Carvalho,MF,pt Portugal,26,1992,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dee86451
+99,Casemiro,MF,br Brazil,26,1992,4,4,329,3.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,4d224fe8
+100,Edinson Cavani,FW,uy Uruguay,31,1987,4,4,342,3.8,3,0,3,3,0,0,0,0,0.79,0.00,0.79,0.79,0.79,Matches,527f063d
+101,Ghaylène Chaalali,MF,tn Tunisia,24,1994,1,1,90,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fb3f920a
+102,Nacer Chadli,MF,be Belgium,28,1989,6,4,326,3.6,1,1,2,1,0,0,0,0,0.28,0.28,0.55,0.28,0.55,Matches,5b54bf3b
+103,Denis Cheryshev,MF,ru Russia,27,1990,5,3,303,3.4,4,0,4,4,0,0,0,0,1.19,0.00,1.19,1.19,1.19,Matches,0ac94a23
+104,Rouzbeh Cheshmi,DF,ir IR Iran,24,1993,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,87c75fb3
+105,Andreas Christensen,DFMF,dk Denmark,22,1996,4,4,305,3.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1cb49278
+106,Hong Chul,DF,kr Korea Republic,27,1990,2,1,97,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c7de2245
+107,Thiago Cionek,DF,pl Poland,32,1986,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,46f5c54d
+108,Viktor Claesson,MF,se Sweden,26,1992,5,5,433,4.8,0,2,2,0,0,0,1,0,0.00,0.42,0.42,0.00,0.42,Matches,b3a712de
+109,Sebastián Coates,DF,uy Uruguay,27,1990,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1fbbfbde
+110,Daniel Colindres,FW,cr Costa Rica,33,1985,2,1,98,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,508317ac
+111,Armando Cooper,MF,pa Panama,30,1987,2,2,180,2.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,c3835594
+112,Vedran Ćorluka,DF,hr Croatia,32,1986,4,1,121,1.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,6ceef869
+113,Andreas Cornelius,FW,dk Denmark,25,1993,3,2,162,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c693347d
+114,Jesús Corona,DFFW,mx Mexico,25,1993,2,0,36,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fb938d24
+115,Diego Costa,FW,es Spain,29,1988,4,4,316,3.5,3,0,3,3,0,0,0,0,0.85,0.00,0.85,0.85,0.85,Matches,a190d597
+116,Douglas Costa,FWMF,br Brazil,27,1990,2,0,78,0.9,0,1,1,0,0,0,0,0,0.00,1.15,1.15,0.00,1.15,Matches,4fa7cb9b
+117,Manuel da Costa,DF,ma Morocco,32,1986,3,2,189,2.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,50e14b3c
+118,Thibaut Courtois,GK,be Belgium,26,1992,7,7,630,7.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1840e36d
+119,Philippe Coutinho,MF,br Brazil,26,1992,5,5,434,4.8,2,2,4,2,0,0,1,0,0.41,0.41,0.83,0.41,0.83,Matches,0ef89a37
+120,Juan Cuadrado,MF,co Colombia,30,1988,4,4,330,3.7,1,1,2,1,0,0,1,0,0.27,0.27,0.55,0.27,0.55,Matches,0ab1f153
+121,Christian Cueva,MF,pe Peru,26,1991,3,3,270,3.0,0,0,0,0,0,1,0,0,0.00,0.00,0.00,0.00,0.00,Matches,57376761
+122,Harold Cummings,DF,pa Panama,26,1992,1,0,45,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d3aa261b
+123,Henrik Dalsgaard,DF,dk Denmark,28,1989,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,563cbac0
+124,Danilo,DF,br Brazil,26,1991,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,94b2001f
+125,Erick Davis,DF,pa Panama,27,1991,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2ffb0739
+126,Salem Al-Dawsari,FW,sa Saudi Arabia,26,1991,3,3,270,3.0,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,60ee859c
+127,Jón Daði Böðvarsson,FW,is Iceland,26,1992,1,1,70,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b62006f1
+128,Kevin De Bruyne,MFFW,be Belgium,26,1991,6,6,540,6.0,1,2,3,1,0,0,1,0,0.17,0.33,0.50,0.17,0.50,Matches,e46012d4
+129,Thomas Delaney,MF,dk Denmark,26,1991,4,4,366,4.1,0,1,1,0,0,0,1,0,0.00,0.25,0.25,0.00,0.25,Matches,fe641c1a
+130,Fabian Delph,MF,eng England,28,1989,4,2,222,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,111c3236
+131,Mousa Dembélé,MF,be Belgium,30,1987,4,2,179,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f7ee69fb
+132,Ousmane Dembélé,MFFW,fr France,21,1997,4,2,165,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b19db005
+133,Leander Dendoncker,DF,be Belgium,23,1995,1,1,90,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,5a7301ae
+134,Ángel Di María,MFFW,ar Argentina,30,1988,3,3,235,2.6,1,0,1,1,0,0,0,0,0.38,0.00,0.38,0.38,0.38,Matches,19cda00b
+135,Ismael Díaz,FWMF,pa Panama,21,1997,1,0,28,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f2a276d1
+136,Eric Dier,MF,eng England,24,1994,6,2,251,2.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ac861941
+137,Nabil Dirar,DF,ma Morocco,32,1986,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2b0d521
+138,Johan Djourou,DF,ch Switzerland,31,1987,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b8673e18
+139,Kasper Dolberg,FW,dk Denmark,20,1997,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cc83b74d
+140,Giovani dos Santos,FWMF,mx Mexico,29,1989,1,0,14,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7dba6233
+141,Jonathan dos Santos,MF,mx Mexico,28,1990,1,0,36,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,91872dec
+142,Julian Draxler,MF,de Germany,24,1993,2,2,135,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1a992676
+143,Josip Drmić,FW,ch Switzerland,25,1992,3,1,113,1.3,1,0,1,1,0,0,0,0,0.80,0.00,0.80,0.80,0.80,Matches,15ea94de
+144,Óscar Duarte,DF,cr Costa Rica,29,1989,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,aa0ac32d
+145,Jimmy Durmaz,MF,se Sweden,29,1989,1,0,17,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f09a8b75
+146,Paulo Dybala,FWMF,ar Argentina,24,1993,1,0,23,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e0921a4f
+147,Alan Dzagoev,MF,ru Russia,27,1990,2,1,42,0.5,0,1,1,0,0,0,0,0,0.00,2.14,2.14,0.00,2.14,Matches,4c45cdc2
+148,Blerim Džemaili,MF,ch Switzerland,32,1986,4,4,324,3.6,1,0,1,1,0,0,0,0,0.28,0.00,0.28,0.28,0.28,Matches,756959aa
+149,Artem Dzyuba,FW,ru Russia,29,1988,5,4,331,3.7,3,2,5,2,1,1,0,0,0.82,0.54,1.36,0.54,1.09,Matches,448a3608
+150,Omid Ebrahimi,MF,ir IR Iran,30,1987,3,3,259,2.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,76bfe66e
+151,Tyronne Ebuehi,DF,ng Nigeria,22,1995,1,0,45,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6af30900
+152,Albin Ekdal,MF,se Sweden,28,1989,5,5,419,4.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f503ea63
+153,Mohamed Elneny,MF,eg Egypt,25,1992,3,3,243,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,47a34c4f
+154,Breel Embolo,MF,ch Switzerland,21,1997,4,1,137,1.5,0,1,1,0,0,0,0,0,0.00,0.66,0.66,0.00,0.66,Matches,0b4f388a
+155,Youssef En-Nesyri,FW,ma Morocco,21,1997,1,0,19,0.2,1,0,1,1,0,0,0,0,4.74,0.00,4.74,4.74,4.74,Matches,04e17fd5
+156,Christian Eriksen,MF,dk Denmark,26,1992,4,4,390,4.3,1,1,2,1,0,0,0,0,0.23,0.23,0.46,0.23,0.46,Matches,980522ec
+157,Aleksandr Erokhin,MF,ru Russia,28,1989,2,0,91,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1c78737d
+158,Fidel Escobar,DF,pa Panama,23,1995,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,4991ec66
+159,Oghenekaro Etebo,MF,ng Nigeria,22,1995,3,3,269,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b579e83d
+160,Saeid Ezatolahi,MF,ir IR Iran,21,1996,2,2,164,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,314d95ac
+161,Marco Fabián,FWMF,mx Mexico,28,1989,1,0,26,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e665a2db
+162,Łukasz Fabiański,GK,pl Poland,33,1985,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9328b835
+163,Fagner,DF,br Brazil,29,1989,4,4,360,4.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a9cc58fe
+164,Fayçal Fajr,MF,ma Morocco,29,1988,2,0,33,0.4,0,1,1,0,0,0,0,0,0.00,2.73,2.73,0.00,2.73,Matches,79135368
+165,Radamel Falcao,FW,co Colombia,32,1986,4,4,375,4.2,1,0,1,1,0,0,1,0,0.24,0.00,0.24,0.24,0.24,Matches,66116290
+166,Salman Al-Faraj,MF,sa Saudi Arabia,28,1989,3,3,270,3.0,1,0,1,0,1,1,0,0,0.33,0.00,0.33,0.00,0.00,Matches,df145034
+167,Jefferson Farfán,FW,pe Peru,33,1984,2,1,129,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c886b062
+168,Ahmed Fathy,DF,eg Egypt,33,1984,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,c3c1b5de
+169,Federico Fazio,DF,ar Argentina,31,1987,1,0,45,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4e358a2d
+170,Nabil Fekir,FWMF,fr France,24,1993,6,0,74,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bece776f
+171,Marouane Fellaini,MF,be Belgium,30,1987,5,3,317,3.5,1,0,1,1,0,0,0,0,0.28,0.00,0.28,0.28,0.28,Matches,87575fd9
+172,Bruno Fernandes,MF,pt Portugal,23,1994,2,1,88,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,507c7bdf
+173,Manuel Fernandes,MF,pt Portugal,32,1986,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,13ac19de
+174,Mário Fernandes,DF,ru Russia,27,1990,5,4,473,5.3,1,1,2,1,0,0,0,0,0.19,0.19,0.38,0.19,0.38,Matches,7c1a0c67
+175,Fernandinho,MF,br Brazil,33,1985,5,1,158,1.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,101da2b5
+176,Alfreð Finnbogason,FW,is Iceland,29,1989,3,3,262,2.9,1,0,1,1,0,0,1,0,0.34,0.00,0.34,0.34,0.34,Matches,f9e7c4ac
+177,Roberto Firmino,FWMF,br Brazil,26,1991,4,0,85,0.9,1,0,1,1,0,0,0,0,1.06,0.00,1.06,1.06,1.06,Matches,4c370d81
+178,Viktor Fischer,FWMF,dk Denmark,24,1994,1,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b5920350
+179,Edison Flores,MF,pe Peru,24,1994,3,3,241,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ef2c82f8
+180,José Fonte,DF,pt Portugal,34,1983,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,90f87966
+181,Emil Forsberg,MF,se Sweden,26,1991,5,5,415,4.6,1,0,1,1,0,0,0,0,0.22,0.00,0.22,0.22,0.22,Matches,9a2e0ccc
+182,Ari Freyr Skúlason,DFMF,is Iceland,31,1987,2,0,19,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cce93ecd
+183,Ali Gabr,DF,eg Egypt,29,1989,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,10331f88
+184,Jesús Gallardo,DF,mx Mexico,23,1994,4,4,334,3.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,d0846b6c
+185,Pedro Gallese,GK,pe Peru,28,1990,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b76e1394
+186,Cristian Gamboa,DF,cr Costa Rica,28,1989,3,3,253,2.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f27680d9
+187,Lamine Gassama,DF,sn Senegal,28,1989,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2361ce33
+188,Mario Gavranović,FW,ch Switzerland,28,1989,2,1,113,1.3,0,1,1,0,0,0,0,0,0.00,0.80,0.80,0.00,0.80,Matches,aad9c3f3
+189,Yuri Gazinskiy,MF,ru Russia,28,1989,4,3,267,3.0,1,0,1,1,0,0,2,0,0.34,0.00,0.34,0.34,0.34,Matches,ecb68eea
+190,David de Gea,GK,es Spain,27,1990,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7ba6d84e
+191,Saman Ghoddos,FWMF,ir IR Iran,24,1993,3,0,32,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f7b1d4e0
+192,Olivier Giroud,FW,fr France,31,1986,7,6,545,6.1,0,1,1,0,0,0,1,0,0.00,0.17,0.17,0.00,0.17,Matches,16ceb862
+193,Rúrik Gíslason,MF,is Iceland,30,1988,2,1,118,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2df0b7ad
+194,Kamil Glik,DF,pl Poland,30,1988,2,1,101,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c6056d58
+195,Diego Godín,DF,uy Uruguay,32,1986,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fc4f85b1
+196,Aníbal Godoy,MF,pa Panama,28,1990,3,3,241,2.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2d496ca3
+197,Aleksandr Golovin,MFFW,ru Russia,22,1996,4,4,401,4.5,1,2,3,1,0,0,1,0,0.22,0.45,0.67,0.22,0.67,Matches,3708e9fa
+198,Gabriel Gómez,MF,pa Panama,34,1984,3,3,248,2.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,9692b3eb
+199,Mario Gómez,FW,de Germany,32,1985,3,0,90,1.0,0,1,1,0,0,0,0,0,0.00,1.00,1.00,0.00,1.00,Matches,71a20ce8
+200,Maxi Gómez,FW,uy Uruguay,21,1996,2,0,33,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4c2e9442
+201,Giancarlo González,DF,cr Costa Rica,30,1988,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,117beb8f
+202,Jacek Góralski,MF,pl Poland,25,1992,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,83b9c48f
+203,Leon Goretzka,MF,de Germany,23,1995,1,1,62,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cc86b9a3
+204,Vladimir Granat,DF,ru Russia,31,1987,1,0,75,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8f04a4af
+205,Andreas Granqvist,DF,se Sweden,33,1985,5,5,450,5.0,2,0,2,0,2,2,0,0,0.40,0.00,0.40,0.00,0.00,Matches,501992d4
+206,Antoine Griezmann,MFFW,fr France,27,1991,7,7,566,6.3,4,2,6,1,3,3,0,0,0.64,0.32,0.95,0.16,0.48,Matches,df69b544
+207,Kamil Grosicki,MFFW,pl Poland,30,1988,3,2,214,2.4,0,1,1,0,0,0,0,0,0.00,0.42,0.42,0.00,0.42,Matches,81d8091f
+208,Andrés Guardado,MF,mx Mexico,31,1986,4,4,303,3.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,ef322658
+209,Gonçalo Guedes,FWMF,pt Portugal,21,1996,4,3,243,2.7,0,1,1,0,0,0,0,0,0.00,0.37,0.37,0.00,0.37,Matches,e6bc67d7
+210,Raphaël Guerreiro,DF,pt Portugal,24,1993,4,4,360,4.0,0,1,1,0,0,0,1,0,0.00,0.25,0.25,0.00,0.25,Matches,048a1cbc
+211,Paolo Guerrero,FW,pe Peru,34,1984,3,2,209,2.3,1,1,2,1,0,0,1,0,0.43,0.43,0.86,0.43,0.86,Matches,ae6657a1
+212,Idrissa Gueye,MF,sn Senegal,28,1989,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,72c812f3
+213,John Guidetti,FW,se Sweden,26,1992,2,0,39,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,99bebd12
+214,İlkay Gündoğan,MF,de Germany,27,1990,1,0,60,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,819b3158
+215,Aron Gunnarsson,MF,is Iceland,29,1989,3,3,251,2.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e2533c20
+216,David Guzmán,MF,cr Costa Rica,28,1990,3,3,243,2.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,bb62beaa
+217,Albert Guðmundsson,FWMF,is Iceland,20,1997,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b79858d5
+218,Essam El-Hadary,GK,eg Egypt,45,1973,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,79307650
+219,Oussama Haddadi,DF,tn Tunisia,26,1992,1,1,90,1.0,0,1,1,0,0,0,0,0,0.00,1.00,1.00,0.00,1.00,Matches,ec400194
+220,Ehsan Hajsafi,DFMF,ir IR Iran,28,1990,3,3,213,2.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b060e3b8
+221,Achraf Hakimi,DF,ma Morocco,19,1998,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,e42d61c7
+222,Emil Hallfreðsson,MF,is Iceland,33,1984,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,86015b20
+223,Tarek Hamed,MF,eg Egypt,29,1988,3,3,229,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,48767945
+224,Genki Haraguchi,MF,jp Japan,27,1991,3,3,244,2.7,1,0,1,1,0,0,0,0,0.37,0.00,0.37,0.37,0.37,Matches,f24ea523
+225,Amine Harit,MF,ma Morocco,20,1997,1,1,81,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e7d59f4f
+226,Makoto Hasebe,MF,jp Japan,34,1984,4,3,279,3.1,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,9ab16552
+227,Mouez Hassen,GK,tn Tunisia,23,1995,1,1,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fd481f3f
+228,Motaz Hawsawi,DF,sa Saudi Arabia,26,1992,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2d370b86
+229,Omar Hawsawi,DF,sa Saudi Arabia,32,1985,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6caca8e5
+230,Osama Hawsawi,DF,sa Saudi Arabia,34,1984,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,af5c59c3
+231,Eden Hazard,FW,be Belgium,27,1991,6,6,517,5.7,3,2,5,2,1,1,1,0,0.52,0.35,0.87,0.35,0.70,Matches,a39bb753
+232,Thorgan Hazard,MF,be Belgium,25,1993,2,1,98,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,50871bcc
+233,Jonas Hector,DF,de Germany,28,1990,2,2,163,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c2009df3
+234,Hwang Hee-chan,MFFW,kr Korea Republic,22,1996,3,2,203,2.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,169fd162
+235,Ahmed Hegazi,DF,eg Egypt,27,1991,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,5540c9dc
+236,Jordan Henderson,MF,eng England,27,1990,5,5,480,5.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,935e6b8f
+237,Javier Hernández,FW,mx Mexico,30,1988,4,4,329,3.7,1,1,2,1,0,0,0,0,0.27,0.27,0.55,0.27,0.55,Matches,189cee7b
+238,Lucas Hernández,DF,fr France,22,1996,7,7,589,6.5,0,2,2,0,0,0,2,0,0.00,0.31,0.31,0.00,0.31,Matches,c3ee18ef
+239,Héctor Herrera,MF,mx Mexico,28,1990,4,4,360,4.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,a8542814
+240,Son Heung-min,FW,kr Korea Republic,25,1992,3,3,270,3.0,2,0,2,2,0,0,1,0,0.67,0.00,0.67,0.67,0.67,Matches,92e7e919
+241,Gonzalo Higuaín,FW,ar Argentina,30,1987,3,1,134,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8a08491a
+242,Oscar Hiljemark,MF,se Sweden,25,1992,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,98e958af
+243,Keisuke Honda,FWMF,jp Japan,32,1986,3,0,50,0.6,1,1,2,1,0,0,0,0,1.80,1.80,3.60,1.80,3.60,Matches,5cfc82a1
+244,Majid Hosseini,DF,ir IR Iran,21,1996,3,2,191,2.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d2161bae
+245,Mats Hummels,DF,de Germany,29,1988,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,05d548d8
+246,Paolo Hurtado,MF,pe Peru,27,1990,1,0,28,0.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,10d58a78
+247,Jo Hyeon-woo,GK,kr Korea Republic,26,1991,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c75a3145
+248,Jang Hyun-soo,DFMF,kr Korea Republic,26,1991,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d0f6a36d
+249,Brian Idowu,MFDF,ng Nigeria,26,1992,3,3,225,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,8387afe6
+250,Odion Ighalo,FW,ng Nigeria,28,1989,3,1,122,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,03622183
+251,Sergei Ignashevich,DF,ru Russia,38,1979,5,5,510,5.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,04f2ed4d
+252,Kelechi Iheanacho,FW,ng Nigeria,21,1996,3,2,148,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c92e1a31
+253,Sverrir Ingi Ingason,DF,is Iceland,24,1993,2,1,116,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3c93b9f0
+254,Arnór Ingvi Traustason,FWMF,is Iceland,25,1993,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7d036b4a
+255,Andrés Iniesta,MF,es Spain,34,1984,4,3,283,3.1,0,1,1,0,0,0,0,0,0.00,0.32,0.32,0.00,0.32,Matches,cfd65a29
+256,Takashi Inui,MF,jp Japan,30,1988,4,3,292,3.2,2,1,3,2,0,0,1,0,0.62,0.31,0.92,0.62,0.92,Matches,61bd33d0
+257,Jackson Irvine,DFMF,au Australia,25,1993,3,0,47,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4637747c
+258,Isco,MF,es Spain,26,1992,4,4,390,4.3,1,0,1,1,0,0,0,0,0.23,0.00,0.23,0.23,0.23,Matches,a0b4bb3e
+259,Branislav Ivanović,DF,rs Serbia,34,1984,2,2,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,85f8571a
+260,Alex Iwobi,MF,ng Nigeria,22,1996,3,1,63,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6ca5ec4b
+261,José Izquierdo,MF,co Colombia,25,1992,1,1,69,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ca2bc3df
+262,Koo Ja-cheol,MFFW,kr Korea Republic,29,1989,2,2,126,1.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3c05e082
+263,Lee Jae-sung,MFFW,kr Korea Republic,25,1992,3,3,270,3.0,0,1,1,0,0,0,1,0,0.00,0.33,0.33,0.00,0.33,Matches,34b0387f
+264,Alireza Jahanbakhsh,MFFW,ir IR Iran,24,1993,3,2,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,08452314
+265,Pontus Jansson,DF,se Sweden,27,1991,2,1,96,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,172e52d8
+266,Adnan Januzaj,FW,be Belgium,23,1995,1,1,85,0.9,1,0,1,1,0,0,0,0,1.06,0.00,1.06,1.06,1.06,Matches,4737cebe
+267,Taisir Al-Jassim,MF,sa Saudi Arabia,33,1984,2,2,133,1.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,ef5c4d7d
+268,Mile Jedinak,MF,au Australia,33,1984,3,3,270,3.0,2,0,2,0,2,2,1,0,0.67,0.00,0.67,0.00,0.00,Matches,22fd2214
+269,Artur Jędrzejczyk,MF,pl Poland,30,1987,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d1943c8b
+270,Tin Jedvaj,DF,hr Croatia,22,1995,1,1,90,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f820504e
+271,Gabriel Jesus,FW,br Brazil,21,1997,5,5,404,4.5,0,1,1,0,0,0,0,0,0.00,0.22,0.22,0.00,0.22,Matches,b66315ae
+272,Raúl Jiménez,FW,mx Mexico,27,1991,2,0,56,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b561db50
+273,Phil Jones,DF,eng England,26,1992,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,def899bd
+274,Park Joo-ho,DF,kr Korea Republic,31,1987,1,1,27,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,502fd802
+275,Luka Jović,FW,rs Serbia,20,1997,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4d8cd038
+276,Tomi Juric,FW,au Australia,26,1991,3,1,95,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,04656087
+277,Mathias Jørgensen,MFDF,dk Denmark,28,1990,3,2,220,2.4,1,0,1,1,0,0,2,0,0.41,0.00,0.41,0.41,0.41,Matches,0db5d2c8
+278,Nicolai Jørgensen,FW,dk Denmark,27,1991,3,2,212,2.4,0,1,1,0,0,0,0,0,0.00,0.42,0.42,0.00,0.42,Matches,dff19848
+279,Ayoub El Kaabi,FW,ma Morocco,24,1993,2,1,98,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b1bfd1d4
+280,Shinji Kagawa,MF,jp Japan,29,1989,3,3,230,2.6,1,1,2,0,1,1,0,0,0.39,0.39,0.78,0.00,0.39,Matches,5afafbfe
+281,Kahraba,FWMF,eg Egypt,24,1994,3,0,47,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,39f6a408
+282,Lovre Kalinić,GK,hr Croatia,28,1990,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3a74f92b
+283,Harry Kane,FW,eng England,24,1993,6,6,572,6.4,6,0,6,3,3,3,0,0,0.94,0.00,0.94,0.47,0.47,Matches,21a66f6a
+284,Mohamed Kanno,MF,sa Saudi Arabia,23,1994,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,74ccf212
+285,N'Golo Kanté,MF,fr France,27,1991,7,7,593,6.6,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,b9fbae28
+286,Eiji Kawashima,GK,jp Japan,35,1983,4,4,360,4.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a4527d33
+287,Saber Khalifa,FW,tn Tunisia,31,1986,1,0,6,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,05174d9e
+288,Ahmed Khalil,MF,tn Tunisia,23,1994,1,0,14,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3e79f465
+289,Saîf-Eddine Khaoui,MF,tn Tunisia,23,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,796b1c41
+290,Wahbi Khazri,FW,tn Tunisia,27,1991,3,3,262,2.9,2,2,4,2,0,0,0,0,0.69,0.69,1.37,0.69,1.37,Matches,2677a1de
+291,Sami Khedira,MF,de Germany,31,1987,2,2,116,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,38ac43d3
+292,Isaac Kiese Thelin,FW,se Sweden,25,1992,4,0,39,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b956af7d
+293,Joshua Kimmich,DF,de Germany,23,1995,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,49296448
+294,Presnel Kimpembe,DF,fr France,22,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,aef6e670
+295,Simon Kjær,DF,dk Denmark,29,1989,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8b8a56ce
+296,Jonas Knudsen,DF,dk Denmark,25,1992,1,1,120,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ec48abb1
+297,Koke,MF,es Spain,26,1992,3,2,230,2.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,55126f3b
+298,Aleksandar Kolarov,DF,rs Serbia,32,1985,3,3,270,3.0,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,eda40760
+299,Vincent Kompany,DF,be Belgium,32,1986,5,4,377,4.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d2bff301
+300,Moussa Konaté,FW,sn Senegal,25,1993,2,0,27,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fcbcbd94
+301,Filip Kostić,MF,rs Serbia,25,1992,3,2,165,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b1cd37e6
+302,Kalidou Koulibaly,DF,sn Senegal,26,1991,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,da974c7b
+303,Cheikhou Kouyaté,MF,sn Senegal,28,1989,3,1,121,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8d3c902d
+304,Mateo Kovačić,MF,hr Croatia,24,1994,5,1,185,2.1,0,1,1,0,0,0,0,0,0.00,0.49,0.49,0.00,0.49,Matches,79c0821a
+305,Dawid Kownacki,FW,pl Poland,21,1997,2,1,74,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,be5e1c4c
+306,Emil Krafth,DF,se Sweden,23,1994,2,1,93,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,77cf6852
+307,Andrej Kramarić,MFFW,hr Croatia,26,1991,7,3,334,3.7,1,0,1,1,0,0,0,0,0.27,0.00,0.27,0.27,0.27,Matches,603cb947
+308,Michael Krohn-Dehli,FWMF,dk Denmark,35,1983,1,0,23,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1c8dc17d
+309,Toni Kroos,MF,de Germany,28,1990,3,3,270,3.0,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,6ce1f46f
+310,Robbie Kruse,FWMF,au Australia,29,1988,3,3,207,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9571ca99
+311,Grzegorz Krychowiak,MF,pl Poland,28,1990,3,3,270,3.0,1,0,1,1,0,0,1,0,0.33,0.00,0.33,0.33,0.33,Matches,580d52dd
+312,Fyodor Kudryashov,DF,ru Russia,31,1987,4,3,335,3.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ae2d3552
+313,Rafał Kurzawa,MF,pl Poland,25,1993,1,1,79,0.9,0,1,1,0,0,0,0,0,0.00,1.14,1.14,0.00,1.14,Matches,3d3b0206
+314,Ilya Kutepov,DF,ru Russia,24,1993,5,5,510,5.7,0,1,1,0,0,0,1,0,0.00,0.18,0.18,0.00,0.18,Matches,ef8cafeb
+315,Daler Kuzyaev,MF,ru Russia,25,1993,5,2,305,3.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d4e93bab
+316,William Kvist,MF,dk Denmark,33,1985,1,1,34,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1c639185
+317,Michael Lang,DF,ch Switzerland,27,1991,3,1,103,1.1,0,0,0,0,0,0,0,1,0.00,0.00,0.00,0.00,0.00,Matches,864db10a
+318,Sebastian Larsson,MF,se Sweden,33,1985,4,4,316,3.5,0,0,0,0,0,0,3,0,0.00,0.00,0.00,0.00,0.00,Matches,b26efc36
+319,Diego Laxalt,DFMF,uy Uruguay,25,1993,4,3,302,3.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f26e3c59
+320,Miguel Layún,MF,mx Mexico,29,1988,4,3,313,3.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,ad6295d4
+321,Mathew Leckie,FWMF,au Australia,27,1991,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b93b7882
+322,Thomas Lemar,MF,fr France,22,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4dbd0916
+323,Lukas Lerager,MF,dk Denmark,24,1993,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1b82f8df
+324,Jefferson Lerma,MF,co Colombia,23,1994,4,2,176,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9b5ce51a
+325,Robert Lewandowski,FW,pl Poland,29,1988,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8d78e732
+326,Stephan Lichtsteiner,DF,ch Switzerland,34,1984,3,3,266,3.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,99b1d0e6
+327,Victor Lindelöf,DF,se Sweden,23,1994,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f5deef4c
+328,Jesse Lingard,MF,eng England,25,1992,6,5,526,5.8,1,1,2,1,0,0,1,0,0.17,0.17,0.34,0.17,0.34,Matches,810e3c74
+329,Adem Ljajić,MF,rs Serbia,26,1991,3,2,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2648e18f
+330,Hugo Lloris,GK,fr France,31,1986,6,6,540,6.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8f62b6ee
+331,Ruben Loftus-Cheek,MF,eng England,22,1996,4,3,274,3.0,0,1,1,0,0,0,1,0,0.00,0.33,0.33,0.00,0.33,Matches,e97fd090
+332,Dejan Lovren,DF,hr Croatia,28,1989,7,6,651,7.2,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1a2935f6
+333,Hirving Lozano,MFFW,mx Mexico,22,1995,4,4,315,3.5,1,1,2,1,0,0,0,0,0.29,0.29,0.57,0.29,0.57,Matches,a69e4806
+334,Filipe Luís,DF,br Brazil,32,1985,2,1,171,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,e4ed2628
+335,José Luis Rodríguez,MFFW,pa Panama,19,1998,3,3,242,2.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b333b014
+336,Romelu Lukaku,FW,be Belgium,25,1993,6,6,473,5.3,4,1,5,4,0,0,0,0,0.76,0.19,0.95,0.76,0.95,Matches,5eae500a
+337,Mikael Lustig,DF,se Sweden,31,1986,4,4,351,3.9,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,54c9ed15
+338,Ali Maâloul,DF,tn Tunisia,28,1990,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c69ff23a
+339,Adolfo Machado,DF,pa Panama,33,1985,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fc29a3a8
+340,Hörður Magnússon,DF,is Iceland,25,1993,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,526541e5
+341,Harry Maguire,DF,eng England,25,1993,7,6,645,7.2,1,1,2,1,0,0,2,0,0.14,0.14,0.28,0.14,0.28,Matches,d8931174
+342,Tomoaki Makino,DF,jp Japan,31,1987,1,1,90,1.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2b0b6462
+343,Steve Mandanda,GK,fr France,33,1985,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1d2d5cc8
+344,Mario Mandžukić,FW,hr Croatia,32,1986,6,6,605,6.7,3,1,4,3,0,0,2,0,0.45,0.15,0.60,0.45,0.60,Matches,afa0d4e0
+345,Sadio Mané,MFFW,sn Senegal,26,1992,3,3,270,3.0,1,0,1,1,0,0,0,0,0.33,0.00,0.33,0.33,0.33,Matches,c691bfe2
+346,Birkir Már Sævarsson,DF,is Iceland,33,1984,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a422fba8
+347,Marcelo,DF,br Brazil,30,1988,4,4,279,3.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,603116a7
+348,José María Giménez,DF,uy Uruguay,23,1995,4,4,360,4.0,1,0,1,1,0,0,0,0,0.25,0.00,0.25,0.25,0.25,Matches,f0da930c
+349,João Mário,MF,pt Portugal,25,1993,4,3,259,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f0021247
+350,Rafael Márquez,MF,mx Mexico,39,1979,3,1,86,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ce067ffe
+351,Marquinhos,DFMF,br Brazil,24,1994,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d5f2f82b
+352,Gelson Martins,FWMF,pt Portugal,23,1995,1,0,32,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3ef0fa48
+353,Javier Mascherano,MF,ar Argentina,34,1984,4,4,360,4.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,5070881b
+354,Aymen Mathlouthi,GK,tn Tunisia,33,1984,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,dd1abe1b
+355,Nemanja Matić,MF,rs Serbia,29,1988,3,3,270,3.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,eb7822d7
+356,Blaise Matuidi,MF,fr France,31,1987,5,4,334,3.7,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,c0cddebe
+357,Abdullah Al-Mayouf,GK,sa Saudi Arabia,31,1987,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c3c96222
+358,Kylian Mbappé,MFFW,fr France,19,1998,7,6,532,5.9,4,0,4,4,0,0,2,0,0.68,0.00,0.68,0.68,0.68,Matches,42fd9c7f
+359,Benjamin Mendy,DF,fr France,23,1994,1,0,41,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5271c8f1
+360,Gabriel Mercado,DF,ar Argentina,31,1987,3,3,270,3.0,1,1,2,1,0,0,1,0,0.33,0.33,0.67,0.33,0.67,Matches,bf97c188
+361,Yassine Meriah,DF,tn Tunisia,24,1993,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3640af28
+362,Dries Mertens,FW,be Belgium,31,1987,6,3,298,3.3,1,1,2,1,0,0,0,0,0.30,0.30,0.60,0.30,0.60,Matches,89b2c8a9
+363,Lionel Messi,FWMF,ar Argentina,30,1987,4,4,360,4.0,1,2,3,1,0,1,1,0,0.25,0.50,0.75,0.25,0.75,Matches,d70ce98e
+364,Thomas Meunier,MF,be Belgium,26,1991,5,5,450,5.0,1,2,3,1,0,0,2,0,0.20,0.40,0.60,0.20,0.60,Matches,e162b013
+365,Maximiliano Meza,MFFW,ar Argentina,25,1992,4,2,208,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e5e15e0a
+366,Nikola Milenković,DF,rs Serbia,20,1997,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bee704fc
+367,Arkadiusz Milik,MF,pl Poland,24,1994,1,1,72,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,85613cf0
+368,Sergej Milinković-Savić,MF,rs Serbia,23,1995,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,4e6dbac4
+369,Luka Milivojević,MF,rs Serbia,27,1991,2,2,170,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2ce2508a
+370,Mark Milligan,DF,au Australia,32,1985,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,34972862
+371,Kim Min-woo,DF,kr Korea Republic,28,1990,2,1,146,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,86468ffb
+372,Yerry Mina,DF,co Colombia,23,1994,3,3,300,3.3,3,0,3,3,0,0,0,0,0.90,0.00,0.90,0.90,0.90,Matches,6d5701f2
+373,Aleksei Miranchuk,MF,ru Russia,22,1995,1,1,59,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a9aa0d1d
+374,Miranda,DF,br Brazil,33,1984,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,314f2124
+375,Aleksandar Mitrović,FW,rs Serbia,23,1994,3,3,266,3.0,1,0,1,1,0,0,2,0,0.34,0.00,0.34,0.34,0.34,Matches,3925dbd6
+376,Luka Modrić,MF,hr Croatia,32,1985,7,7,691,7.7,2,1,3,1,1,2,0,0,0.26,0.13,0.39,0.13,0.26,Matches,6025fab1
+377,Milad Mohammadi,DFMF,ir IR Iran,24,1993,2,0,57,0.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,740a0e28
+378,Marwan Mohsen,FW,eg Egypt,29,1989,3,3,206,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,90df9350
+379,Johan Mojica,DF,co Colombia,25,1992,4,4,390,4.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,608f2092
+380,Aaron Mooy,MF,au Australia,27,1990,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,47b7e3af
+381,Hussain Al Moqahwi,MF,sa Saudi Arabia,30,1988,2,1,137,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7dfe2bb0
+382,Héctor Moreno,DF,mx Mexico,30,1988,3,3,270,3.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,5d311e8d
+383,Sam Morsy,MF,eg Egypt,26,1991,1,0,41,0.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a23c0949
+384,Yasser Al Mosailem,GK,sa Saudi Arabia,34,1984,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6869a0aa
+385,Victor Moses,MF,ng Nigeria,27,1990,3,3,270,3.0,1,1,2,0,1,1,0,0,0.33,0.33,0.67,0.00,0.33,Matches,e726e11e
+386,João Moutinho,MF,pt Portugal,31,1986,3,2,185,2.1,0,1,1,0,0,0,0,0,0.00,0.49,0.49,0.00,0.49,Matches,f5a00fa4
+387,Thomas Müller,MF,de Germany,28,1989,3,2,208,2.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,3c6089ab
+388,Munir,GK,ma Morocco,29,1989,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fc8287db
+389,Luis Muriel,FW,co Colombia,27,1991,2,0,93,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,eb2fe5b6
+390,Óscar Murillo,DF,co Colombia,30,1988,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,372c2df8
+391,Ahmed Musa,FW,ng Nigeria,25,1992,3,2,208,2.3,2,0,2,2,0,0,0,0,0.87,0.00,0.87,0.87,0.87,Matches,b7084daf
+392,Fernando Muslera,GK,uy Uruguay,31,1986,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a2abe631
+393,Yoshinori Mutō,FW,jp Japan,25,1992,1,1,81,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5343eb4e
+394,Fahad Al Muwallad,FW,sa Saudi Arabia,23,1994,3,2,182,2.0,0,0,0,0,0,1,0,0,0.00,0.00,0.00,0.00,0.00,Matches,23f32ea1
+395,Alfred N'Diaye,MF,sn Senegal,28,1990,2,2,149,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7789bf63
+396,Khadim N'Diaye,GK,sn Senegal,33,1985,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f0581469
+397,Cheikh N'Doye,MF,sn Senegal,32,1986,2,0,39,0.4,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f1b2365a
+398,Andrew Nabbout,FW,au Australia,25,1992,2,2,137,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d62a84de
+399,Nacho,DF,es Spain,28,1990,2,2,159,1.8,1,0,1,1,0,0,0,0,0.57,0.00,0.57,0.57,0.57,Matches,2946f9a1
+400,Yūto Nagatomo,DF,jp Japan,31,1986,4,4,360,4.0,0,1,1,0,0,0,0,0,0.00,0.25,0.25,0.00,0.25,Matches,4b6960d2
+401,Hamdi Nagguez,DF,tn Tunisia,25,1992,2,1,157,1.7,0,1,1,0,0,0,0,0,0.00,0.57,0.57,0.00,0.57,Matches,ad3b22f1
+402,Nahitan Nández,MF,uy Uruguay,22,1995,5,4,290,3.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,95facda1
+403,Keylor Navas,GK,cr Costa Rica,31,1986,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ecada4fc
+404,Badou Ndiaye,MF,sn Senegal,27,1990,1,1,80,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,960acc0a
+405,Wilfred Ndidi,MF,ng Nigeria,21,1996,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6b47c5db
+406,Manuel Neuer,GK,de Germany,32,1986,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8778c910
+407,Neymar,MF,br Brazil,26,1992,5,5,450,5.0,2,2,4,2,0,0,1,0,0.40,0.40,0.80,0.40,0.80,Matches,69384e5d
+408,M'Baye Niang,FW,sn Senegal,23,1994,3,3,244,2.7,1,1,2,1,0,0,2,0,0.37,0.37,0.74,0.37,0.74,Matches,2054d037
+409,Simeon Nwankwo,FW,ng Nigeria,26,1992,2,0,4,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,80dbbd10
+410,Steven Nzonzi,MF,fr France,29,1988,5,1,146,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c7526c18
+411,John Obi Mikel,MF,ng Nigeria,31,1987,3,3,267,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,424d5f72
+412,Guillermo Ochoa,GK,mx Mexico,32,1985,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1e9bde92
+413,Shinji Okazaki,MF,jp Japan,32,1986,3,1,68,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,68796d61
+414,Robin Olsen,GK,se Sweden,28,1990,5,5,450,5.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e7ee38c3
+415,Martin Olsson,DFMF,se Sweden,30,1988,2,0,35,0.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2f72f79e
+416,Kenneth Omeruo,DF,ng Nigeria,24,1993,2,2,179,2.0,0,1,1,0,0,0,0,0,0.00,0.50,0.50,0.00,0.50,Matches,0f0aa5b4
+417,Yuya Osako,FW,jp Japan,28,1990,4,3,308,3.4,1,0,1,1,0,0,0,0,0.29,0.00,0.29,0.29,0.29,Matches,f69fba57
+418,David Ospina,GK,co Colombia,29,1988,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,82b1198a
+419,Nicolás Otamendi,DF,ar Argentina,30,1988,4,4,360,4.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,0d267745
+420,Abdullah Otayf,MF,sa Saudi Arabia,25,1992,3,3,243,2.7,0,1,1,0,0,0,0,0,0.00,0.37,0.37,0.00,0.37,Matches,508d44cf
+421,Luis Ovalle,DF,pa Panama,29,1988,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d1f5fe0a
+422,Bryan Oviedo,DF,cr Costa Rica,28,1990,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,31faf295
+423,Mohammed Al-Owais,GK,sa Saudi Arabia,26,1991,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f2c060c6
+424,Mesut Özil,MF,de Germany,29,1988,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,16380240
+425,Rui Patrício,GK,pt Portugal,30,1988,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,79b0d6a0
+426,Paulinho,MF,br Brazil,29,1988,5,5,349,3.9,1,0,1,1,0,0,0,0,0.26,0.00,0.26,0.26,0.26,Matches,bb7337cc
+427,Benjamin Pavard,DF,fr France,22,1996,6,6,540,6.0,1,0,1,1,0,0,1,0,0.17,0.00,0.17,0.17,0.17,Matches,45a03961
+428,Cristian Pavón,FW,ar Argentina,22,1996,4,1,155,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a664b026
+429,Michał Pazdan,DF,pl Poland,30,1987,2,2,169,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5114b89a
+430,Jaime Penedo,GK,pa Panama,36,1981,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,16549316
+431,Pepe,DF,pt Portugal,35,1983,4,4,360,4.0,1,0,1,1,0,0,0,0,0.25,0.00,0.25,0.25,0.25,Matches,c906ce0f
+432,Oribe Peralta,FW,mx Mexico,34,1984,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5e6758f3
+433,Ricardo Pereira,DF,pt Portugal,24,1993,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,75a72a99
+434,Blas Pérez,FW,pa Panama,37,1981,2,2,162,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b9c81163
+435,Enzo Pérez,MF,ar Argentina,32,1986,3,3,192,2.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6d27cfc2
+436,Ivan Perišić,MF,hr Croatia,29,1989,7,7,629,7.0,3,1,4,3,0,0,0,0,0.43,0.14,0.57,0.43,0.57,Matches,6fe90922
+437,Sławomir Peszko,MF,pl Poland,33,1985,1,0,11,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0629adab
+438,Jordan Pickford,GK,eng England,24,1994,7,7,690,7.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4806ec67
+439,Gerard Piqué,DF,es Spain,31,1987,4,4,390,4.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,adfc9123
+440,Łukasz Piszczek,DF,pl Poland,33,1985,2,2,172,1.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fe2db476
+441,Josip Pivarić,DF,hr Croatia,29,1989,4,1,203,2.3,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7c224498
+442,Marko Pjaca,MF,hr Croatia,23,1995,3,1,83,0.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,2c38b327
+443,Marvin Plattenhardt,DF,de Germany,26,1992,1,1,78,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f7aa75bd
+444,Paul Pogba,MF,fr France,25,1993,6,6,538,6.0,1,0,1,1,0,0,1,0,0.17,0.00,0.17,0.17,0.17,Matches,867239d3
+445,Yussuf Poulsen,MFFW,dk Denmark,23,1994,3,3,268,3.0,1,0,1,1,0,0,2,0,0.34,0.00,0.34,0.34,0.34,Matches,d2416c2e
+446,Morteza Pouraliganji,DF,ir IR Iran,26,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2c2066f4
+447,Aleksandar Prijović,FW,rs Serbia,28,1990,1,0,2,0.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,aec63b70
+448,Ricardo Quaresma,MF,pt Portugal,34,1983,3,1,116,1.3,1,0,1,1,0,0,1,0,0.78,0.00,0.78,0.78,0.78,Matches,6b6d252d
+449,Juan Quintero,MF,co Colombia,25,1993,4,4,307,3.4,1,2,3,1,0,0,0,0,0.29,0.59,0.88,0.29,0.88,Matches,540d0b37
+450,Nemanja Radonjić,FWMF,rs Serbia,22,1996,2,0,19,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0630eb63
+451,Ivan Rakitić,MF,hr Croatia,30,1988,7,6,640,7.1,1,0,1,1,0,0,1,0,0.14,0.00,0.14,0.14,0.14,Matches,89f951b5
+452,Christian Ramos,DF,pe Peru,29,1988,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,87196c85
+453,Sergio Ramos,DF,es Spain,32,1986,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,08511d65
+454,Marcus Rashford,FW,eng England,20,1997,6,1,202,2.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a1d5bd30
+455,Ante Rebić,MF,hr Croatia,24,1993,6,6,543,6.0,1,0,1,1,0,0,2,0,0.17,0.00,0.17,0.17,0.17,Matches,536cebe5
+456,Marco Reus,MF,de Germany,29,1989,3,2,211,2.3,1,1,2,1,0,0,0,0,0.43,0.43,0.85,0.43,0.85,Matches,36a3ff67
+457,Ramin Rezaeian,DF,ir IR Iran,28,1990,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c0ae3446
+458,Josh Risdon,DF,au Australia,25,1992,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,22b526b8
+459,Rodrigo,FWMF,es Spain,27,1991,3,0,26,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1fb1c435
+460,Alberto Rodríguez,DF,pe Peru,34,1984,2,2,135,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b03fb96e
+461,Cristian Rodríguez,MF,uy Uruguay,32,1985,5,1,168,1.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,dcd67568
+462,James Rodríguez,MF,co Colombia,26,1991,3,2,152,1.7,0,2,2,0,0,0,1,0,0.00,1.18,1.18,0.00,1.18,Matches,715bf047
+463,Ricardo Rodríguez,DF,ch Switzerland,25,1992,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7f78ad23
+464,Tom Rogić,MF,au Australia,25,1992,3,3,223,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,27ff9bdb
+465,Marcos Rojo,DF,ar Argentina,28,1990,3,3,225,2.5,1,1,2,1,0,0,1,0,0.40,0.40,0.80,0.40,0.80,Matches,e0991c04
+466,Cristiano Ronaldo,FW,pt Portugal,33,1985,4,4,360,4.0,4,0,4,3,1,2,2,0,1.00,0.00,1.00,0.75,0.75,Matches,dea698d9
+467,Danny Rose,MF,eng England,27,1990,5,2,205,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,89d10e53
+468,Antonio Rüdiger,DF,de Germany,25,1993,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,18b896d6
+469,Sebastian Rudy,MF,de Germany,28,1990,1,1,30,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,80f36c88
+470,Raúl Ruidíaz,FW,pe Peru,27,1990,2,0,15,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7a4296e1
+471,Bryan Ruiz,FW,cr Costa Rica,32,1985,3,3,270,3.0,0,0,0,0,0,1,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fa6292e2
+472,Antonio Rukavina,DF,rs Serbia,34,1984,2,1,99,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e12d7851
+473,Mathew Ryan,GK,au Australia,26,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4535e4bb
+474,Maciej Rybus,MFDF,pl Poland,28,1989,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,86dd16a8
+475,Youssouf Sabaly,DF,sn Senegal,25,1993,3,3,253,2.8,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fbbb9269
+476,Mohammed Al Sahlawi,FW,sa Saudi Arabia,31,1987,2,1,96,1.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2c330ad2
+477,Abdallah Said,MF,eg Egypt,32,1985,3,3,224,2.5,0,1,1,0,0,0,0,0,0.00,0.40,0.40,0.00,0.40,Matches,b29aec24
+478,Trent Sainsbury,DF,au Australia,26,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c8bfb695
+479,Romain Saïss,DF,ma Morocco,28,1990,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9fbbcf39
+480,Gōtoku Sakai,MF,jp Japan,27,1991,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c8e25f78
+481,Hiroki Sakai,DF,jp Japan,28,1990,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d63e2912
+482,Diafra Sakho,FW,sn Senegal,28,1989,1,0,5,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,57c433c8
+483,Mohamed Salah,MFFW,eg Egypt,25,1992,2,2,180,2.0,2,0,2,1,1,1,0,0,1.00,0.00,1.00,0.50,0.50,Matches,e342ad68
+484,Carlos Salcedo,DF,mx Mexico,24,1993,4,4,360,4.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,64c07ae1
+485,Eduardo Salvio,MFDF,ar Argentina,27,1990,2,2,145,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5f424f35
+486,Aleksandr Samedov,MF,ru Russia,33,1984,5,5,356,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,44c3d1d2
+487,Carlos Sánchez,MF,uy Uruguay,33,1984,3,1,124,1.4,0,2,2,0,0,0,0,0,0.00,1.45,1.45,0.00,1.45,Matches,a6dbad80
+488,Carlos Sánchez,MF,co Colombia,32,1986,3,3,170,1.9,0,0,0,0,0,0,1,1,0.00,0.00,0.00,0.00,0.00,Matches,50b51fac
+489,Davinson Sánchez,DF,co Colombia,22,1996,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,da7b447d
+490,Salif Sané,DF,sn Senegal,27,1990,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,791abba1
+491,Anderson Santamaría,DF,pe Peru,26,1992,2,1,135,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7b0c89ae
+492,Ismaila Sarr,MFFW,sn Senegal,20,1998,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bfdb33aa
+493,Ferjani Sassi,MF,tn Tunisia,26,1992,3,3,193,2.1,1,0,1,0,1,1,2,0,0.47,0.00,0.47,0.00,0.00,Matches,35bf6065
+494,Fabian Schär,DF,ch Switzerland,26,1991,3,3,270,3.0,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,c8aa95da
+495,Kasper Schmeichel,GK,dk Denmark,31,1986,4,4,390,4.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,53af52f3
+496,Lasse Schöne,MF,dk Denmark,32,1986,3,1,221,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c3a8bcd8
+497,Ju Se-jong,MF,kr Korea Republic,27,1990,2,1,85,0.9,0,1,1,0,0,0,0,0,0.00,1.06,1.06,0.00,1.06,Matches,ca8ca082
+498,Haris Seferović,FW,ch Switzerland,26,1992,3,2,142,1.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a45eac1f
+499,Moon Seon-min,MF,kr Korea Republic,26,1992,2,2,144,1.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,61c75363
+500,Lee Seung-woo,FWMF,kr Korea Republic,20,1998,2,0,46,0.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,0f22b650
+501,Yasser Al-Shahrani,DF,sa Saudi Arabia,26,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,251c164e
+502,Xherdan Shaqiri,MF,ch Switzerland,26,1991,4,4,350,3.9,1,1,2,1,0,0,1,0,0.26,0.26,0.51,0.26,0.51,Matches,6421ec64
+503,Yahya Al-Shehri,FW,sa Saudi Arabia,27,1990,2,1,85,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,858a6aab
+504,Mohamed El-Shenawy,GK,eg Egypt,29,1988,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b3b16d95
+505,Gaku Shibasaki,MF,jp Japan,26,1992,4,4,339,3.8,0,1,1,0,0,0,1,0,0.00,0.27,0.27,0.00,0.27,Matches,d2ac648c
+506,Kim Shin-wook,FW,kr Korea Republic,30,1988,1,1,66,0.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a28c86c0
+507,Masoud Shojaei,MF,ir IR Iran,34,1984,1,1,67,0.7,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,a898d91e
+508,Gen Shoji,DF,jp Japan,25,1992,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8b28686a
+509,Djibril Sidibé,DF,fr France,25,1992,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4c5b714f
+510,Björn Sigurðarson,FW,is Iceland,27,1991,3,0,43,0.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,bb79b58f
+511,Gylfi Sigurðsson,MFFW,is Iceland,28,1989,3,3,270,3.0,1,0,1,0,1,2,0,0,0.33,0.00,0.33,0.00,0.00,Matches,76dd1480
+512,Ragnar Sigurðsson,DF,is Iceland,31,1986,3,3,223,2.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b6cd4243
+513,Adrien Silva,MF,pt Portugal,29,1989,3,2,156,1.7,0,1,1,0,0,0,1,0,0.00,0.58,0.58,0.00,0.58,Matches,d6f88a1d
+514,André Silva,FW,pt Portugal,22,1995,3,1,117,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3effaa34
+515,Bernardo Silva,MF,pt Portugal,23,1994,4,3,238,2.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3eb22ec9
+516,David Silva,MF,es Spain,32,1986,4,4,324,3.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e2716bd0
+517,Thiago Silva,DF,br Brazil,33,1984,5,5,450,5.0,1,0,1,1,0,0,0,0,0.20,0.00,0.20,0.20,0.20,Matches,86e7deaf
+518,Pione Sisto,MFFW,dk Denmark,23,1995,4,3,230,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,fd9c4805
+519,Ellyes Skhiri,MF,tn Tunisia,23,1995,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c2211709
+520,Naïm Sliti,FW,tn Tunisia,25,1992,3,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2e0367a6
+521,Ian Smith,MF,cr Costa Rica,20,1998,1,0,1,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4b972767
+522,Igor Smolnikov,DF,ru Russia,29,1988,1,1,35,0.4,0,0,0,0,0,0,2,1,0.00,0.00,0.00,0.00,0.00,Matches,76d5857d
+523,Fyodor Smolov,FW,ru Russia,28,1990,5,1,222,2.5,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,cbbfa2e7
+524,Cédric Soares,DF,pt Portugal,26,1991,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,839c14e1
+525,Ramadan Sobhi,MF,eg Egypt,21,1997,3,0,59,0.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,98be0d02
+526,Yann Sommer,GK,ch Switzerland,29,1988,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,420c18a1
+527,Bassem Srarfi,FWMF,tn Tunisia,20,1997,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,84549a07
+528,Raheem Sterling,FW,eng England,23,1994,6,6,451,5.0,0,1,1,0,0,0,0,0,0.00,0.20,0.20,0.00,0.20,Matches,b400bde0
+529,Vladimir Stojković,GK,rs Serbia,34,1983,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,c089980e
+530,John Stones,DF,eng England,24,1994,7,7,645,7.2,2,0,2,2,0,0,1,0,0.28,0.00,0.28,0.28,0.28,Matches,5eecec3d
+531,Ivan Strinić,DF,hr Croatia,30,1987,6,6,508,5.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,52e2ef8f
+532,Jens Stryger Larsen,DF,dk Denmark,27,1991,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f91e81c9
+533,Cristhian Stuani,FW,uy Uruguay,31,1986,2,1,75,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,220c11f1
+534,Luis Suárez,FW,uy Uruguay,31,1987,5,5,450,5.0,2,1,3,2,0,0,0,0,0.40,0.20,0.60,0.40,0.60,Matches,a6154613
+535,Danijel Subašić,GK,hr Croatia,33,1984,6,6,630,7.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,f6db3bd5
+536,Niklas Süle,DF,de Germany,22,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e33c06cf
+537,Ki Sung-yueng,MF,kr Korea Republic,29,1989,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,1d8c99b0
+538,Gustav Svensson,MF,se Sweden,31,1987,3,1,134,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,733713ef
+539,Wojciech Szczęsny,GK,pl Poland,28,1990,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,01b8a2b2
+540,Dušan Tadić,MF,rs Serbia,29,1988,3,3,261,2.9,0,1,1,0,0,0,0,0,0.00,0.34,0.34,0.00,0.34,Matches,2475dcc6
+541,Nicolás Tagliafico,DF,ar Argentina,25,1992,4,4,349,3.9,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,f0661424
+542,Renato Tapia,MF,pe Peru,22,1995,2,2,148,1.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,34269bdf
+543,Mehdi Taremi,MFFW,ir IR Iran,25,1992,3,2,203,2.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4c2a5d34
+544,Luis Tejada,FW,pa Panama,36,1982,2,0,53,0.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,1ace84bf
+545,Yeltsin Tejeda,MF,cr Costa Rica,26,1992,1,0,8,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,74319b04
+546,Łukasz Teodorczyk,FW,pl Poland,27,1991,2,0,31,0.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,7e81a17d
+547,Florian Thauvin,FWMF,fr France,25,1993,1,0,2,0.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2b9fdeea
+548,Youri Tielemans,MFFW,be Belgium,21,1997,4,2,176,2.0,0,2,2,0,0,0,1,0,0.00,1.02,1.02,0.00,1.02,Matches,56f7a928
+549,Ola Toivonen,FW,se Sweden,31,1986,5,5,397,4.4,1,1,2,1,0,0,0,0,0.23,0.23,0.45,0.23,0.45,Matches,de4fe7a2
+550,Corentin Tolisso,MF,fr France,23,1994,5,2,195,2.2,0,1,1,0,0,0,1,0,0.00,0.46,0.46,0.00,0.46,Matches,652d4c37
+551,Lucas Torreira,MF,uy Uruguay,22,1996,5,3,306,3.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,52611641
+552,Gabriel Torres,FW,pa Panama,29,1988,2,1,73,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d71833f6
+553,Román Torres,DF,pa Panama,32,1986,3,3,235,2.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,9787f0ad
+554,Duško Tošić,DF,rs Serbia,33,1985,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,523057ea
+555,Miguel Trauco,DF,pe Peru,25,1992,3,3,261,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,e4b72e34
+556,Trézéguet,MFFW,eg Egypt,23,1994,3,3,237,2.6,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,3ae14ed1
+557,Kieran Trippier,MF,eng England,27,1990,6,6,579,6.4,1,1,2,1,0,0,0,0,0.16,0.16,0.31,0.16,0.31,Matches,21512407
+558,William Troost-Ekong,DF,ng Nigeria,24,1993,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,7ed4921e
+559,Samuel Umtiti,DF,fr France,24,1993,6,6,540,6.0,1,0,1,1,0,0,0,0,0.17,0.00,0.17,0.17,0.17,Matches,3eed9821
+560,Marco Ureña,FW,cr Costa Rica,28,1990,2,2,118,1.3,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,823e3479
+561,Mateus Uribe,MF,co Colombia,27,1991,3,1,183,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b997c3de
+562,Jonathan Urretaviscaya,FWMF,uy Uruguay,28,1990,1,0,18,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6465d159
+563,Takashi Usami,MF,jp Japan,26,1992,2,1,68,0.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,2bed2986
+564,Francis Uzoho,GK,ng Nigeria,19,1998,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,cfd68aa7
+565,Raphaël Varane,DF,fr France,25,1993,7,7,630,7.0,1,0,1,1,0,0,0,0,0.14,0.00,0.14,0.14,0.14,Matches,9f8e9423
+566,Jamie Vardy,FW,eng England,31,1987,4,1,160,1.8,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,45963054
+567,Guillermo Varela,DF,uy Uruguay,25,1993,2,2,180,2.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5c961282
+568,Lucas Vázquez,MF,es Spain,26,1991,2,1,83,0.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fd51b456
+569,Matías Vecino,MF,uy Uruguay,26,1991,5,5,414,4.6,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,44ac04e9
+570,Carlos Vela,MFFW,mx Mexico,29,1989,4,4,313,3.5,1,0,1,0,1,1,0,0,0.29,0.00,0.29,0.00,0.00,Matches,e0cd04e0
+571,Miloš Veljković,DF,rs Serbia,22,1995,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a5ae8f8e
+572,Johan Venegas,FW,cr Costa Rica,29,1988,2,2,149,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,5eadd340
+573,Thomas Vermaelen,DF,be Belgium,32,1985,3,1,133,1.5,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,d0d79694
+574,Jan Vertonghen,DF,be Belgium,31,1987,6,6,540,6.0,1,0,1,1,0,0,2,0,0.17,0.00,0.17,0.17,0.17,Matches,ba23a904
+575,Domagoj Vida,DF,hr Croatia,29,1989,6,6,630,7.0,1,1,2,1,0,0,1,0,0.14,0.14,0.29,0.14,0.29,Matches,3f359b33
+576,Šime Vrsaljko,DF,hr Croatia,26,1992,6,6,606,6.7,0,1,1,0,0,0,2,0,0.00,0.15,0.15,0.00,0.15,Matches,46a8347f
+577,Moussa Wagué,DF,sn Senegal,19,1998,3,2,197,2.2,1,0,1,1,0,0,0,0,0.46,0.00,0.46,0.46,0.46,Matches,808df563
+578,Kyle Walker,DF,eng England,28,1990,5,5,493,5.5,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,86dd77d1
+579,Rodney Wallace,DFMF,cr Costa Rica,29,1988,1,0,10,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,4fe634dd
+580,Amr Warda,MF,eg Egypt,24,1993,3,1,154,1.7,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,901d3e51
+581,Kendall Waston,DF,cr Costa Rica,30,1988,1,1,90,1.0,1,0,1,1,0,0,1,0,1.00,0.00,1.00,1.00,1.00,Matches,02ea59b0
+582,Danny Welbeck,FWMF,eng England,27,1990,1,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ce5143da
+583,Timo Werner,FW,de Germany,22,1996,3,3,265,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,49fe9070
+584,Willian,MF,br Brazil,29,1988,5,5,359,4.0,0,1,1,0,0,0,0,0,0.00,0.25,0.25,0.00,0.25,Matches,8b9ebd03
+585,Axel Witsel,MF,be Belgium,29,1989,6,6,539,6.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,5dfc6ad5
+586,Jung Woo-young,MF,kr Korea Republic,28,1989,3,1,128,1.4,0,0,0,0,0,0,2,0,0.00,0.00,0.00,0.00,0.00,Matches,858a34b8
+587,Granit Xhaka,MF,ch Switzerland,25,1992,4,4,360,4.0,1,0,1,1,0,0,1,0,0.25,0.00,0.25,0.25,0.25,Matches,e61b8aee
+588,Hotaru Yamaguchi,MF,jp Japan,27,1990,3,1,111,1.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,8c147c14
+589,Go Yo-han,DFFW,kr Korea Republic,30,1988,1,0,12,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,fbc52591
+590,Lee Yong,DF,kr Korea Republic,31,1986,3,3,270,3.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,95e57652
+591,Maya Yoshida,DF,jp Japan,29,1988,4,4,360,4.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,caffaf5a
+592,Yoshimar Yotún,MF,pe Peru,28,1990,3,3,180,2.0,0,0,0,0,0,0,1,0,0.00,0.00,0.00,0.00,0.00,Matches,b6af8c85
+593,Ashley Young,MF,eng England,32,1985,5,5,461,5.1,0,1,1,0,0,0,0,0,0.00,0.20,0.20,0.00,0.20,Matches,be927d03
+594,Kim Young-gwon,DF,kr Korea Republic,28,1990,3,3,270,3.0,1,0,1,1,0,0,1,0,0.33,0.00,0.33,0.33,0.33,Matches,9459ace1
+595,Yun Young-sun,DF,kr Korea Republic,29,1988,1,1,90,1.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,3ce8104c
+596,Denis Zakaria,DFMF,ch Switzerland,21,1996,2,0,52,0.6,0,1,1,0,0,0,1,0,0.00,1.73,1.73,0.00,1.73,Matches,384d58d9
+597,Cristián Zapata,DF,co Colombia,31,1986,1,0,5,0.1,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,b1deecf8
+598,Yuri Zhirkov,DF,ru Russia,34,1983,3,3,220,2.4,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,ed2b33cb
+599,Piotr Zieliński,FWMF,pl Poland,24,1994,3,3,258,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,a5296e55
+600,Andrija Živković,FWMF,rs Serbia,21,1996,1,0,16,0.2,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,321f83a2
+601,Hakim Ziyech,MF,ma Morocco,25,1993,3,3,264,2.9,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,6622454d
+602,Roman Zobnin,MF,ru Russia,24,1994,5,5,510,5.7,0,1,1,0,0,0,1,0,0.00,0.18,0.18,0.00,0.18,Matches,0a215326
+603,Steven Zuber,MF,ch Switzerland,26,1991,3,3,251,2.8,1,0,1,1,0,0,0,0,0.36,0.00,0.36,0.36,0.36,Matches,b6a6e0a7
+604,Hannes Þór Halldórsson,GK,is Iceland,34,1984,3,3,270,3.0,0,0,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00,Matches,0f276764
